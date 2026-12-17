@@ -9,7 +9,7 @@ A four-chapter interactive generative artwork by **YesOkLab | WRISTORY Project**
 - **Companion Edition (Planned):** Same work, companion edition planned on another chain (Base / Highlight, 93 editions, planned for January 3, 2027)
 
 ## File Integrity (SHA-256)
-- `index.html` SHA-256: `549e296e461626e10f82986af25f2ef9abcb8cd836b6a36d461396d02b9ff863`
+- `index.html` SHA-256: `dc0ab7c4b4df2d6f0dd2e436edc230d080c3dd0c15cd41b85a718f7dc8934f2c`
 
 ## Sealed Predictions (Chapter III)
 | No. | Due Date | SHA-256 Commitment |
